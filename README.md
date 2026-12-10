@@ -1,101 +1,140 @@
-# 👋 Hi, I'm Amirulhazym
-<AI(m)>bitious AI/ML Engineer | EEE Grad (Computer Engineering, UTM) | GenAI & MLOps
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/amirulhazym) [![Portfolio](https://img.shields.io/badge/Portfolio-View-green?logo=figma)](https://amirulhazym.framer.ai) [![Email](https://img.shields.io/badge/Email-Contact-orange?logo=gmail)](mailto:amirulhazym@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/amirulhazym)
+# Amirulhazym
 
-## About Me
-An ambitious self-directed AI Engineer who has proactively transitioned from an Electronic Engineeringbackground to architect, build, and deploy production-grade, end-to-end AI systems. My portfoliodemonstrates a proven ability to engineer complex, API-driven applications, implement advanced RAGpipelines with quantitative performance validation, and automate MLOps pipeline with GitHub Actions
-(GHA), across multi-cloud environments including AWS and GCP.
+### Applied AI Engineer · Agentic RAG · AI Agent Harness Engineering
 
-"observe . vision . improvise" is my own main principle since 2019 that i used in solving ANYthings!
-I'm now open to opportunities in Malaysia/Singapore.
-📍 Malaysia/Singapore
+*B.Eng. (Electrical - Electronics), Major in Computer Engineering · Universiti Teknologi Malaysia (UTM)*
 
-**Education**: Bachelor's in Electrical & Electronic Engineering (Computer Engineering Major), Universiti Teknologi Malaysia (Graduated Feb 2025).  
-**Final Year Project**: Enabling Smart Faculty Systems Through AI Integration.  
-**Relevant Courses**: Artificial Intelligence, Engineering Management, Information Security, Design Thinking, Computer Architecture.  
-**Workshop**: Google Build With AI 2025 (Google Developer Group UTM, April 2025).
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-amirulhazym-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amirulhazym)
+[![Email](https://img.shields.io/badge/Email-amirulhazym%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirulhazym@gmail.com)
+[![Location](https://img.shields.io/badge/Selangor%2C%20MY%20%7C%20Global%20Remote-2EA043?style=for-the-badge)](#)
 
-## Skills
-Leveraging these for end-to-end AI/ML pipelines, from data processing to cloud deployment.
+<br/>
 
-### Programming
-[![Python](https://img.shields.io/badge/Python-Active-brightgreen?logo=python)](https://python.org)
+> **Observe · Vision · Improvise** — Building local-first, verifiable, end-to-end AI systems engineered for real operational constraints, quantitative evaluation, and deterministic safety boundaries.
 
-### Data Science & ML
-- Pandas, NumPy, Scikit-learn, XGBoost
-- Imbalanced Data Handling (SMOTE), Exploratory Data Analysis (EDA), Feature Engineering, Pipelines, Hyperparameter Tuning, SHAP
+</div>
 
-### Big Data & Streaming
-- Apache Spark (PySpark), Apache Kafka (Proof of Concept)
+---
 
-### MLOps
-- CI/CD Pipelines (GitHub Actions), Containerization (Docker)
-- Experiment Tracking (MLflow), Data Versioning (DVC)
-- Kubernetes (kubectl, Minikube basics), AWS SAM (IaC)
-- Monitoring (Grafana, Prometheus)
+## Core Engineering Focus (USPs)
 
-### NLP & Gen AI
-- Retrieval-Augmented Generation (RAG), LangChain
-- Hugging Face Transformers, Sentence Transformers
-- Vector Databases (FAISS, Pinecone), Fine-tuning, RAGAs Evaluation
+| Pillar | What I Engineer & Ship |
+| :--- | :--- |
+| **Sovereign & Bilingual Agentic RAG** | Dual-mode inference (`LOCAL_ONPREM` Ollama/ONNX <-> `CLOUD_API` DeepSeek V4 prefix caching), Qdrant Hybrid Search (Dense + Sparse BM25 RRF), Parent-Child chunking, bounded LangGraph orchestration, typed FastAPI SSE, and 3-judge confidence-cascaded evaluation. |
+| **AI Agent Harness & Multi-Channel Ops** | Extending and hardening model-agnostic agent runtimes (`Hermes v0.21.0`) for 24/7 reliability on constrained `1.9 GiB RAM` VPS infrastructure: SQLite FTS5 session memory, deterministic scheduled workflows, atomic state writes, `300s` HITL approvals, 3-job CI gates, and fail-closed multi-agent routing. |
+| **Full-Stack ML, APIs & Cloud Pipelines** | Layered FastAPI backends, Next.js/TypeScript AI workspaces, explainable imbalanced-data ML (XGBoost + SMOTE + SHAP), 6.3M-row PySpark/MLflow/DVC MLOps pipelines, and event-driven serverless AWS/GCP data workflows. |
 
-### API Development & Web
-- FastAPI, Streamlit, Openrouter API, Google API, RESTAPI, Groq
+---
 
-### Cloud & Platforms
-- **AWS**: Lambda, S3, API Gateway, CloudFormation, CloudWatch, ECR, EC2, IAM, SageMaker AI
-- **GCP**: Cloud Functions, GCS, BigQuery, Cloud Vision API, Google API
+## Flagship 2026 Systems
 
-### Workspace & Tools
-- Git/GitHub, Google AI Studio, Grok Workspace, Google Colab, Jupyter Lab, VS Code, NotebookLM
+### 1. [Sovereign Hybrid Agentic RAG Platform (`sovereign-agentic-rag` v3.1.1)](https://github.com/amirulhazym/sovereign-agentic-rag)
 
-### Vibe-Coding & Autonomous Agents
-- Genspark AI, Manus AI, GLM (Z.ai), Emergent AI, Cline
+![Local Speedup](https://img.shields.io/badge/Local%20CPU-12.6x%20Faster%20(24.6s)-2EA043?style=flat-square)
+![Cloud Speedup](https://img.shields.io/badge/DeepSeek%20V4-4.2s%20%7C%2072%25--84%25%20Cache-356AC3?style=flat-square)
+![Citations](https://img.shields.io/badge/Citations%20%26%20Refusal-100%25%20Verified-0E8A16?style=flat-square)
+![Eval Cascade](https://img.shields.io/badge/3--Judge%20Eval-Kappa%201.000%20%7C%20--19.7%25%20Cost-6F42C1?style=flat-square)
+![CI](https://img.shields.io/badge/CI%20Tests-99%20Passing-2EA043?style=flat-square)
 
-## Featured Projects
-Hands-on builds showcasing production-grade AI/ML—code, demos, and metrics on GitHub & portfolio.
+Private, bilingual (**EN / BM / code-switching**), local-first Agentic RAG platform built for air-gapped sovereignty and prefix-cached cloud speed, pairing a clean `/chat` executive workspace with a glass-box `/studio` developer trace & evaluation console.
 
-- **[Serverless Real-Time Fraud Detection API on AWS Lambda](https://github.com/amirulhazym/realtime-fraud-detection-api)** (May 2025)  
-  Containerized FastAPI + XGBoost on AWS Lambda/SAM (IaC). Achieved 98.1% recall & 76.3% precision (261/266 frauds detected). Overcame 250MB limit via S3 loading; integrated SHAP explainability. Live demo: Streamlit app.  
-  *Tech*: EDA, Hyperparameter Tuning, Docker, ECR, CloudWatch.
+<details>
+<summary><b>Inspect Full Architecture & Verified v3.1.1 Benchmarks</b></summary>
 
-- **[Automated MLOps Pipeline (Fraud Model)](https://github.com/amirulhazym/mlops-automated-pipeline)** (July 2025)  
-  End-to-end pipeline for 6.4M-row dataset with PySpark ETL. CI/CD via GitHub Actions (Flake8/Pytest); MLflow tracked XGBoost (F1: 0.888, beat TensorFlow MLP). DVC for 1GB+ data versioning on S3; Grafana/Prometheus monitoring.  
-  *Tech*: Feature Engineering, Pipelines, Monitoring.
+- **Dual-Mode Sovereignty & Speed:** Cuts air-gapped CPU median latency **12.6x** (`310.6s -> 24.6s` on Ollama `Qwen3.8-4B` + FastEmbed ONNX) and achieves **`4.2s` median (`73.4x` faster)** with **`72%-84%` live DeepSeek V4 prefix cache hits** in cloud mode; strict `collection_id` isolation & zero-web-fallback.
+- **High-Precision Retrieval & Bounded Control Flow:** Async `PyMuPDF4LLM` `ParentChunk`/`ChildChunk` + `Breadcrumb` ingestion -> Qdrant Hybrid Search (`BAAI/bge-m3` + BM25 RRF, **`1.000` context precision**) -> ONNX Cross-Encoder re-ranking -> bounded LangGraph state machine (`max_retries=2`) with history-aware multi-turn follow-ups, adaptive cross-collection fallback, **`100%` verified `[doc_id:pX]` citations (10/10)**, and **`100%` unanswerable trap refusal (2/2, zero hallucinations)**.
+- **Full-Stack UX & 3-Judge Confidence Cascade:** Separated `/chat` and `/studio` Next.js 15 surfaces with real-time `BroadcastChannel` sync over Typed FastAPI SSE (**`99` passing CI tests**), plus a decoupled `eval/` harness (`LocalNLIVerifier` ONNX, `TypeSafeJEVEvaluator`, `DeepSeekLLMJudge`) delivering **`100%` pass rate**, **Cohen's Kappa `1.000`**, and **`19.7%` cloud eval cost savings (`1.80x` local speedup)**.
+- *Direct architectural evolution of my 2025 multilingual RAG project ([`malay-qa-bot-rag`](https://github.com/amirulhazym/malay-qa-bot-rag)).*
 
-- **[Multilingual Chatbot for e-Commerce with Multi-Turn RAG](https://github.com/amirulhazym/malay-qa-bot-rag)** (April 2025)  
-  Bilingual (Malay/English) bot: V1 self-hosted to V2 decoupled API. +16x Answer Relevancy & +250% Context Recall (RAGAs); +53% factuality with Gemini-2.5-flash. Dockerized FastAPI/Streamlit on Hugging Face Spaces.  
-  *Tech*: LangChain, Pinecone, Cross-Encoder, Fine-tuning.
+</details>
 
-- **[GCP Vision API: OCR Text Extractor](https://github.com/amirulhazym/gcp-vision-api-ocr)** (Mini, April 2025)  
-  Streamlit UI for image text extraction via GCP Vision API—rapid cloud AI integration.
+---
 
-- **[Serverless Data Pipeline on GCP](https://github.com/amirulhazym/gcp-serverless-etl-pipeline)** (Mini, May 2025)  
-  Event-driven ETL: GCS uploads trigger Cloud Functions for BigQuery loading.
+### 2. [Hermes: AI Agent Harness & Multi-Channel Operations (`hermes-agent-personal_assistant`)](https://github.com/amirulhazym/hermes-agent-personal_assistant)
 
-- **[Sentiment Analysis Web App with RoBERTa](https://github.com/amirulhazym/sentiment-analysis-api)** (Mini, May 2025)  
-  Fine-tuned RoBERTa (70% accuracy on TweetEval); deployed to Hugging Face Spaces.
+![Runtime](https://img.shields.io/badge/Hermes-v0.21.0%20%7C%20MIT-356AC3?style=flat-square)
+![Live Scale](https://img.shields.io/badge/SQLite%20FTS5-~1%2C977%20Sessions%20%7C%2013%20Cron-003B57?style=flat-square)
+![CI Gates](https://img.shields.io/badge/3--Job%20CI-test%20%7C%20pytest%20%7C%20695--File%20Guards-2EA043?style=flat-square)
+![Router Slice](https://img.shields.io/badge/Multi--Agent%20Router-Slice%20v1%20%7C%2018%20Security%20Tests-6F42C1?style=flat-square)
 
-## Certifications
-Continuous upskilling in AI/ML—full details on portfolio.
+Model-agnostic AI agent runtime (Nous Research Hermes) extended and hardened into a 24/7 multi-channel operations harness across **Telegram, WhatsApp (local Baileys bridge), and CLI** on a `1.9 GiB RAM` VPS since June 2026.
 
-- Machine Learning Specialization (DeepLearning.AI/Coursera, Oct 2025)
-- Generative AI with Large Language Models (DeepLearning.AI & AWS/Coursera, Sep 2025)
-- Supervised Machine Learning: Regression and Classification (DeepLearning.AI, Aug 2025)
-- AWS Cloud Technical Essentials (AWS/Coursera, July 2025)
-- IBM Python for Data Science, AI & Development (IBM/Coursera, May 2025)
-- Data Analysis Using PySpark (Coursera Project Network, May 2025)
-- AWS Foundations: Machine Learning Basics (AWS/Simplilearn, April 2025)
-- Transformer Models and BERT Model (Google Cloud/Simplilearn, April 2025)
-- Microsoft Certified: Gen AI for Productivity and Growth (Microsoft/Jobstreet, Feb 2025)
+<details>
+<summary><b>Inspect Harness Capabilities, 3-Job CI & Multi-Agent Router Slice v1</b></summary>
 
-## Activities & Initiatives
-- **Authoring Prompt Engineering Guide**: ‘Prompt Sempurna: Panduan Asas Berkomunikasi dengan AI’—beginner guide on principles, techniques, use cases, and ethics for tools like ChatGPT, Gemini, Grok.
-- **No-Code & Vibe-Coding Exploration**: Hands-on with n8n (workflow automation), autonomous agents (Genspark, Manus), and vibe-coding tools (Gemini CLI, Qwen Code CLI, Cline, Z.ai GLM 4.6, Emergent AI).
-- **Future Platform**: Own domain MyIntelligence.my for AI/ML content and showcases.
+- **24/7 Operational Dogfooding:** Continuously operated on real daily workflows with tangible failure cost (`~1,977` SQLite FTS5 sessions, `13` active scheduled jobs, `9` modular plugins, `112` skill definitions [`29` project-specific], `125` automation scripts, `context7` MCP).
+- **Governance, Reliability & 3-Job CI:** Fail-closed allowlist & LID/JID session-resume checks, `300s` HITL approvals, atomic state writes with `.bak1/.bak2/.bak3` rotation, `AGENTS.md` v4 exact-SHA release promotion, and 3 parallel GitHub Actions CI jobs (`105` deterministic `unittest` + `~300+` clean-clone `pytest` + `secret-scan`/`pii-review`/`695`-file SHA-256 manifest guards).
+- **Multi-Agent Department Router (Slice v1 Verified):** Standalone Pydantic v2 package (`config/departments.example.yaml`, `router/registry.py`, `router/handoff.py`, **`18` unit & negative security tests**, public ADR) enforcing fail-closed pre-prompt JID mapping, recursive Zero Raw JID rejection (`@g.us`/`@lid`), `origin != target`, `depth <= 2`, restart-safe `sha256` idempotency, and `blocked_awaiting_owner_approval` gates.
 
-References available upon request. Let's collaborate on impactful AI projects! 🚀
+</details>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirulhazym&show_icons=true&theme=radical&hide_border=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirulhazym&layout=compact&theme=radical&hide_border=true)
+---
+
+## Applied ML & Cloud Foundations (2025)
+
+| Project | Verified Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **[Serverless Fraud Detection API](https://github.com/amirulhazym/realtime-fraud-detection-api)** | Imbalanced XGBoost + SMOTE (`98.12%` recall, `76.32%` precision, `F1 0.8586`); bypassed AWS Lambda 250MB limit via dynamic S3 model-loading; EC2 SHAP explainability + Streamlit UI. | Python, FastAPI, XGBoost, Docker, AWS Lambda/SAM/S3, SHAP |
+| **[Automated Fraud MLOps Pipeline](https://github.com/amirulhazym/mlops-automated-pipeline)** | 6.3M-row PySpark ETL + MLflow champion XGBoost (`F1 0.888` vs. TF MLP `0.837`); DVC/S3 data versioning, GitHub Actions CI/CD, Evidently + Prometheus/Grafana drift monitoring. | PySpark, MLflow, DVC/S3, GitHub Actions, Docker, Evidently |
+| **[Multilingual E-Commerce RAG](https://github.com/amirulhazym/malay-qa-bot-rag)** | Bilingual `v1 -> v2` RAG foundation (FAISS/FLAN-T5 -> decoupled FastAPI + Pinecone + Cross-Encoder + RAGAs) that evolved into `sovereign-agentic-rag`. | FastAPI, Streamlit, LangChain, Pinecone, Cross-Encoder, RAGAs |
+| **[GCP Serverless ETL Pipeline](https://github.com/amirulhazym/gcp-serverless-etl-pipeline)** | Event-driven data ingestion: GCS upload -> Eventarc -> Gen 2 Cloud Function -> Pandas transformation -> BigQuery warehouse load. | Python, GCP Cloud Functions, GCS, Eventarc, BigQuery |
+| **[GCP Vision OCR](https://github.com/amirulhazym/gcp-vision.api-ocr)** & **[RoBERTa Sentiment](https://github.com/amirulhazym/sentiment-analysis-api)** | Applied CV/NLP utilities: GCP Vision `document_text_detection` extractor & fine-tuned `twitter-roberta-base-sentiment` web app. | Python, Transformers, GCP Vision API, Streamlit |
+
+---
+
+## Technical Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQLite%20FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic%20v2-E92063?style=flat-square&logo=pydantic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost%20%2B%20SHAP-150458?style=flat-square" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/GCP%20BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux%20%2F%20systemd-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
+
+- **Agentic AI & Harness:** LangGraph, LangChain, multi-step state machines, tool/function calling, MCP, plugins & lifecycle hooks, SQLite FTS5, fail-closed routing & HITL approvals
+- **RAG & Evaluation:** Qdrant Hybrid (Dense + Sparse BM25 RRF), Pinecone, FAISS, FastEmbed ONNX, Cross-Encoder re-ranking, Parent-Child + Breadcrumb chunking, RAGAs & Confidence-Cascaded Eval (ONNX NLI, TypeSafe JEV, LLM-as-a-Judge)
+- **Backend, Data & MLOps:** Python, FastAPI, Typed SSE, REST APIs, SQL (SQLite/FTS5, BigQuery), PySpark, Pandas, Scikit-learn, XGBoost, SMOTE, SHAP, MLflow, DVC, Evidently AI, Docker Compose, GitHub Actions
+
+---
+
+## GitHub Activity & Language Metrics
+
+<div align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=amirulhazym&show_icons=true&hide_border=true&bg_color=00000000&title_color=356AC3&icon_color=356AC3&text_color=768390&rank_icon=github" alt="Amirulhazym GitHub Stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirulhazym&layout=compact&langs_count=6&hide=html,jupyter%20notebook&hide_border=true&bg_color=00000000&title_color=356AC3&text_color=768390" alt="Amirulhazym Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=amirulhazym&hide_border=true&background=00000000&ring=356AC3&fire=356AC3&currStreakLabel=356AC3&sideLabels=768390&currStreakNum=768390&sideNums=768390&dates=768390" alt="Amirulhazym GitHub Streak" />
+
+</div>
+
+---
+
+## Education & Certifications
+
+- **Bachelor of Engineering (Electrical - Electronics), Major in Computer Engineering** · Universiti Teknologi Malaysia *(2025)* — *FYP: Enabling Smart Faculty Systems Through the Integration of AI*
+- **Generative and Agentic AI** · Saïd Business School, University of Oxford / Coursera *(Nov 2025)*
+- **Generative AI with Large Language Models** · DeepLearning.AI & AWS / Coursera *(Sep 2025)*
+- **Supervised Machine Learning: Regression and Classification** · DeepLearning.AI / Coursera *(Aug 2025)*
+- **AWS Cloud Technical Essentials** · AWS / Coursera *(Jul 2025)* · **IBM Python for Data Science, AI & Development** *(May 2025)*
+
+---
+
+<div align="center">
+<sub>Open to Applied AI Engineer, AI Solution Engineer, and GenAI Engineer roles (Kuala Lumpur / Selangor or Global Remote). Connect on <a href="https://linkedin.com/in/amirulhazym">LinkedIn</a> or via <a href="mailto:amirulhazym@gmail.com">email</a>.</sub>
+</div>
