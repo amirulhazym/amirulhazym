@@ -12,13 +12,14 @@
 
 <br/>
 
-> **Observe · Vision · Improvise** — Building local-first, verifiable, end-to-end AI systems engineered for real operational constraints, quantitative evaluation, and deterministic safety boundaries.
+> **Observe · Vision · Improvise**
+> — Building local-first, verifiable, end-to-end AI systems engineered for real operational constraints, quantitative evaluation, and deterministic safety boundaries.
 
 </div>
 
 ---
 
-## Core Engineering Focus (USPs)
+## Core Engineering Focus 
 
 | Pillar | What I Engineer & Ship |
 | :--- | :--- |
@@ -28,7 +29,7 @@
 
 ---
 
-## Flagship 2026 Systems
+## Flagship 2026 Projects Built
 
 ### 1. [Sovereign Hybrid Agentic RAG Platform (`sovereign-agentic-rag` v3.1.1)](https://github.com/amirulhazym/sovereign-agentic-rag)
 
