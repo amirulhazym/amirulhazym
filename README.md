@@ -13,6 +13,11 @@
 <br/>
 
 > **Observe · Vision · Improvise**
+
+> Observe the world on how it's done,
+> Set a vision on how to achieve similar,
+> Improvise on how to achieve better.
+
 > — Building local-first, verifiable, end-to-end AI systems engineered for real operational constraints, quantitative evaluation, and deterministic safety boundaries.
 
 </div>
@@ -73,7 +78,7 @@ Model-agnostic AI agent runtime (Nous Research Hermes) extended and hardened int
 
 ---
 
-## Applied ML & Cloud Foundations (2025)
+## Applied AI, ML & Cloud Foundations (2025)
 
 | Project | Verified Engineering Highlights | Core Stack |
 | :--- | :--- | :--- |
