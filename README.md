@@ -18,19 +18,22 @@
 > Set a vision on how to achieve similar,
 > Improvise on how to achieve better.
 
-> — Building local-first, verifiable, end-to-end AI systems engineered for real operational constraints, quantitative evaluation, and deterministic safety boundaries.
-
 </div>
+
+<br/>
+
+I'm **Amirulhazym**, an `<AI(m)>bitious` Applied AI Engineer with a creative design background who builds end-to-end AI systems through `#LearnbyDoing`. I work iteratively from **Self-Research -> POC -> MVP -> Enhancement**, pairing detail-oriented architecture with result-oriented execution under real operational constraints (cost, latency, RAM, and safety). From 2025 cloud AI, MLOps, and serverless data pipelines to 2026 bilingual Agentic RAG and 24/7 multi-channel AI agent operations, I focus on turning open-ended problems into working, testable software.
 
 ---
 
-## Core Engineering Focus 
+## Core Engineering Focus
 
-| Pillar | What I Engineer & Ship |
-| :--- | :--- |
-| **Sovereign & Bilingual Agentic RAG** | Dual-mode inference (`LOCAL_ONPREM` Ollama/ONNX <-> `CLOUD_API` DeepSeek V4 prefix caching), Qdrant Hybrid Search (Dense + Sparse BM25 RRF), Parent-Child chunking, bounded LangGraph orchestration, typed FastAPI SSE, and 3-judge confidence-cascaded evaluation. |
-| **AI Agent Harness & Multi-Channel Ops** | Extending and hardening model-agnostic agent runtimes (`Hermes v0.21.0`) for 24/7 reliability on constrained `1.9 GiB RAM` VPS infrastructure: SQLite FTS5 session memory, deterministic scheduled workflows, atomic state writes, `300s` HITL approvals, 3-job CI gates, and fail-closed multi-agent routing. |
-| **Full-Stack ML, APIs & Cloud Pipelines** | Layered FastAPI backends, Next.js/TypeScript AI workspaces, explainable imbalanced-data ML (XGBoost + SMOTE + SHAP), 6.3M-row PySpark/MLflow/DVC MLOps pipelines, and event-driven serverless AWS/GCP data workflows. |
+| Engineering Pillar | General Capability | Specific Systems & Tools Shipped (2025-2026) |
+| :--- | :--- | :--- |
+| **Retrieval & Agentic AI Systems** | Designing grounded RAG workflows, hybrid retrieval pipelines, bounded agent orchestration, and automated evaluation suites | [`sovereign-agentic-rag`](https://github.com/amirulhazym/sovereign-agentic-rag) v3.1.1 (Qdrant Hybrid Dense + Sparse BM25 RRF, Parent-Child + Breadcrumb chunking, ONNX Cross-Encoder, LangGraph bounded retries, DeepSeek V4.1 prefix caching + Ollama `Qwen3.8-4B`, 3-judge confidence-cascaded evaluation pipeline); [`malay-qa-bot-rag`](https://github.com/amirulhazym/malay-qa-bot-rag) (Pinecone, FAISS, RAGAs) |
+| **AI Agent Harness & Operations** | Extending and hardening model-agnostic agent runtimes for 24/7 multi-channel reliability under strict RAM, cost, and safety boundaries | [`hermes-agent-personal_assistant`](https://github.com/amirulhazym/hermes-agent-personal_assistant) (Nous Research Hermes `v0.21.0` on `1.9 GiB RAM` VPS, Telegram/WhatsApp/CLI, SQLite FTS5 `1,983+` sessions, `13` scheduled jobs, `300s` HITL approvals, atomic state writes, 3-job CI with `328` standalone pytest + `105` unittest + `695`-file SHA-256 manifest, Tier 2 multi-agent `router/` Slice v1 with `18` security tests) |
+| **Full-Stack AI Apps & APIs** | Building end-to-end user workspaces, typed streaming APIs, and contract-tested client/server architectures | Python, FastAPI, Typed SSE, Pydantic v2, Next.js 15, TypeScript, Tailwind CSS, SQLite, Vitest, Pytest, `BroadcastChannel` real-time `/chat` <-> `/studio` sync |
+| **ML, MLOps & Cloud Data Pipelines** | Training explainable tabular/NLP models, automating large-scale data pipelines, and shipping containerized CI/CD workflows | [`realtime-fraud-detection-api`](https://github.com/amirulhazym/realtime-fraud-detection-api) (XGBoost + SMOTE + SHAP, AWS Lambda/SAM/S3), [`mlops-automated-pipeline`](https://github.com/amirulhazym/mlops-automated-pipeline) (6.3M-row PySpark, MLflow, DVC/S3, Evidently, Prometheus/Grafana), [`gcp-serverless-etl-pipeline`](https://github.com/amirulhazym/gcp-serverless-etl-pipeline) (GCS -> Eventarc -> Cloud Functions -> BigQuery), [`gcp-vision.api-ocr`](https://github.com/amirulhazym/gcp-vision.api-ocr), [`sentiment-analysis-api`](https://github.com/amirulhazym/sentiment-analysis-api), Docker Compose, GitHub Actions |
 
 ---
 
@@ -39,7 +42,7 @@
 ### 1. [Sovereign Hybrid Agentic RAG Platform (`sovereign-agentic-rag` v3.1.1)](https://github.com/amirulhazym/sovereign-agentic-rag)
 
 ![Local Speedup](https://img.shields.io/badge/Local%20CPU-12.6x%20Faster%20(24.6s)-2EA043?style=flat-square)
-![Cloud Speedup](https://img.shields.io/badge/DeepSeek%20V4-4.2s%20%7C%2072%25--84%25%20Cache-356AC3?style=flat-square)
+![Cloud Speedup](https://img.shields.io/badge/DeepSeek%20V4.1-4.2s%20%7C%2072%25--84%25%20Cache-356AC3?style=flat-square)
 ![Citations](https://img.shields.io/badge/Citations%20%26%20Refusal-100%25%20Verified-0E8A16?style=flat-square)
 ![Eval Cascade](https://img.shields.io/badge/3--Judge%20Eval-Kappa%201.000%20%7C%20--19.7%25%20Cost-6F42C1?style=flat-square)
 ![CI](https://img.shields.io/badge/CI%20Tests-99%20Passing-2EA043?style=flat-square)
@@ -49,9 +52,9 @@ Private, bilingual (**EN / BM / code-switching**), local-first Agentic RAG platf
 <details>
 <summary><b>Inspect Full Architecture & Verified v3.1.1 Benchmarks</b></summary>
 
-- **Dual-Mode Sovereignty & Speed:** Cuts air-gapped CPU median latency **12.6x** (`310.6s -> 24.6s` on Ollama `Qwen3.8-4B` + FastEmbed ONNX) and achieves **`4.2s` median (`73.4x` faster)** with **`72%-84%` live DeepSeek V4 prefix cache hits** in cloud mode; strict `collection_id` isolation & zero-web-fallback.
-- **High-Precision Retrieval & Bounded Control Flow:** Async `PyMuPDF4LLM` `ParentChunk`/`ChildChunk` + `Breadcrumb` ingestion -> Qdrant Hybrid Search (`BAAI/bge-m3` + BM25 RRF, **`1.000` context precision**) -> ONNX Cross-Encoder re-ranking -> bounded LangGraph state machine (`max_retries=2`) with history-aware multi-turn follow-ups, adaptive cross-collection fallback, **`100%` verified `[doc_id:pX]` citations (10/10)**, and **`100%` unanswerable trap refusal (2/2, zero hallucinations)**.
-- **Full-Stack UX & 3-Judge Confidence Cascade:** Separated `/chat` and `/studio` Next.js 15 surfaces with real-time `BroadcastChannel` sync over Typed FastAPI SSE (**`99` passing CI tests**), plus a decoupled `eval/` harness (`LocalNLIVerifier` ONNX, `TypeSafeJEVEvaluator`, `DeepSeekLLMJudge`) delivering **`100%` pass rate**, **Cohen's Kappa `1.000`**, and **`19.7%` cloud eval cost savings (`1.80x` local speedup)**.
+- **Dual-Mode Sovereignty & Speed:** Cuts air-gapped CPU median latency **12.6x** (`310.6s -> 24.6s` on Ollama `Qwen3.8-4B` + FastEmbed ONNX) and achieves **`4.2s` median (`73.4x` faster)** with **`72%-84%` live DeepSeek V4.1 prefix cache hits** in cloud mode; strict `collection_id` isolation & zero-web-fallback.
+- **High-Precision Retrieval & Bounded Control Flow:** Async `PyMuPDF4LLM` `ParentChunk`/`ChildChunk` + `Breadcrumb` ingestion -> Qdrant Hybrid Search (`BAAI/bge-m3` + BM25 RRF, **`1.000` context precision**) -> ONNX Cross-Encoder re-ranking -> bounded LangGraph state machine (`max_retries=2`) with history-aware multi-turn follow-ups, adaptive cross-collection fallback, **`10/10` verified `[doc_id:pX]` citations**, and **`2/2` unanswerable refusals on a 12-query evaluation suite (zero hallucinations)**.
+- **Full-Stack UX & 3-Judge Confidence Cascade:** Separated `/chat` and `/studio` Next.js 15 surfaces with real-time `BroadcastChannel` sync over Typed FastAPI SSE (**`99` passing CI tests**), plus a decoupled evaluation pipeline (`LocalNLIVerifier` ONNX, `TypeSafeJEVEvaluator`, `DeepSeekLLMJudge`) delivering **`100%` pass rate**, **Cohen's Kappa `1.000`**, and **`19.7%` cloud eval cost savings (`1.80x` local speedup)**.
 - *Direct architectural evolution of my 2025 multilingual RAG project ([`malay-qa-bot-rag`](https://github.com/amirulhazym/malay-qa-bot-rag)).*
 
 </details>
@@ -61,7 +64,7 @@ Private, bilingual (**EN / BM / code-switching**), local-first Agentic RAG platf
 ### 2. [Hermes: AI Agent Harness & Multi-Channel Operations (`hermes-agent-personal_assistant`)](https://github.com/amirulhazym/hermes-agent-personal_assistant)
 
 ![Runtime](https://img.shields.io/badge/Hermes-v0.21.0%20%7C%20MIT-356AC3?style=flat-square)
-![Live Scale](https://img.shields.io/badge/SQLite%20FTS5-~1%2C977%20Sessions%20%7C%2013%20Cron-003B57?style=flat-square)
+![Live Scale](https://img.shields.io/badge/SQLite%20FTS5-1%2C983%2B%20Sessions%20%7C%2013%20Cron-003B57?style=flat-square)
 ![CI Gates](https://img.shields.io/badge/3--Job%20CI-test%20%7C%20pytest%20%7C%20695--File%20Guards-2EA043?style=flat-square)
 ![Router Slice](https://img.shields.io/badge/Multi--Agent%20Router-Slice%20v1%20%7C%2018%20Security%20Tests-6F42C1?style=flat-square)
 
@@ -70,8 +73,8 @@ Model-agnostic AI agent runtime (Nous Research Hermes) extended and hardened int
 <details>
 <summary><b>Inspect Harness Capabilities, 3-Job CI & Multi-Agent Router Slice v1</b></summary>
 
-- **24/7 Operational Dogfooding:** Continuously operated on real daily workflows with tangible failure cost (`~1,977` SQLite FTS5 sessions, `13` active scheduled jobs, `9` modular plugins, `112` skill definitions [`29` project-specific], `125` automation scripts, `context7` MCP).
-- **Governance, Reliability & 3-Job CI:** Fail-closed allowlist & LID/JID session-resume checks, `300s` HITL approvals, atomic state writes with `.bak1/.bak2/.bak3` rotation, `AGENTS.md` v4 exact-SHA release promotion, and 3 parallel GitHub Actions CI jobs (`105` deterministic `unittest` + `~300+` clean-clone `pytest` + `secret-scan`/`pii-review`/`695`-file SHA-256 manifest guards).
+- **24/7 Operational Dogfooding:** Continuously operated on real daily workflows with tangible failure cost (`1,983+` SQLite FTS5 sessions, `13` active scheduled jobs, `9` modular plugins, `112` skill definitions [`29` project-specific], `125` automation scripts, `context7` MCP).
+- **Governance, Reliability & 3-Job CI:** Fail-closed allowlist & LID/JID session-resume checks, `300s` HITL approvals, atomic state writes with `.bak1/.bak2/.bak3` rotation, `AGENTS.md` v4 exact-SHA release promotion, and 3 parallel GitHub Actions CI jobs (`105` deterministic `unittest` + `328` standalone `pytest` tests + `secret-scan`/`pii-review`/`695`-file SHA-256 manifest guards).
 - **Multi-Agent Department Router (Slice v1 Verified):** Standalone Pydantic v2 package (`config/departments.example.yaml`, `router/registry.py`, `router/handoff.py`, **`18` unit & negative security tests**, public ADR) enforcing fail-closed pre-prompt JID mapping, recursive Zero Raw JID rejection (`@g.us`/`@lid`), `origin != target`, `depth <= 2`, restart-safe `sha256` idempotency, and `blocked_awaiting_owner_approval` gates.
 
 </details>
@@ -111,7 +114,7 @@ Model-agnostic AI agent runtime (Nous Research Hermes) extended and hardened int
 </p>
 
 - **Agentic AI & Harness:** LangGraph, LangChain, multi-step state machines, tool/function calling, MCP, plugins & lifecycle hooks, SQLite FTS5, fail-closed routing & HITL approvals
-- **RAG & Evaluation:** Qdrant Hybrid (Dense + Sparse BM25 RRF), Pinecone, FAISS, FastEmbed ONNX, Cross-Encoder re-ranking, Parent-Child + Breadcrumb chunking, RAGAs & Confidence-Cascaded Eval (ONNX NLI, TypeSafe JEV, LLM-as-a-Judge)
+- **RAG & Evaluation:** Qdrant Hybrid (Dense + Sparse BM25 RRF), Pinecone, FAISS, FastEmbed ONNX, Cross-Encoder re-ranking, Parent-Child + Breadcrumb chunking, RAGAs-style & Confidence-Cascaded Evaluation Pipelines (ONNX NLI, TypeSafe JEV, LLM-as-a-Judge)
 - **Backend, Data & MLOps:** Python, FastAPI, Typed SSE, REST APIs, SQL (SQLite/FTS5, BigQuery), PySpark, Pandas, Scikit-learn, XGBoost, SMOTE, SHAP, MLflow, DVC, Evidently AI, Docker Compose, GitHub Actions
 
 ---
@@ -133,7 +136,7 @@ Model-agnostic AI agent runtime (Nous Research Hermes) extended and hardened int
 
 ## Education & Certifications
 
-- **Bachelor of Engineering (Electrical - Electronics), Major in Computer Engineering** · Universiti Teknologi Malaysia *(2025)* — *FYP: Enabling Smart Faculty Systems Through the Integration of AI*
+- **Bachelor of Engineering (Electrical - Electronics), Major in Computer Engineering** · Universiti Teknologi Malaysia *(2025)* | *FYP: Enabling Smart Faculty Systems Through the Integration of AI*
 - **Generative and Agentic AI** · Saïd Business School, University of Oxford / Coursera *(Nov 2025)*
 - **Generative AI with Large Language Models** · DeepLearning.AI & AWS / Coursera *(Sep 2025)*
 - **Supervised Machine Learning: Regression and Classification** · DeepLearning.AI / Coursera *(Aug 2025)*
